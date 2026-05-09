@@ -2,7 +2,18 @@
   "title": "One Piece",
   "description": "",
   "artist": "Oda Eiichiro",
-  "author": "",
+  "author": "Oda Eiichiro",
   "cover": "",
-  "chapters": {}
+  "chapters": {
+    "00001": {
+      "title": "0001",
+      "volume": "001",
+      "last_updated": "1778287514",
+      "groups": {
+        "": [
+          ""
+        ]
+      }
+    }
+  }
 }
